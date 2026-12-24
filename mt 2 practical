@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Information Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .faculty-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .faculty-card {
+            background-color: white;
+            width: 230px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+        }
+
+        .faculty-card img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid darkblue;
+        }
+
+        .faculty-card h2 {
+            color: darkblue;
+            font-size: 20px;
+        }
+
+        .faculty-card p {
+            color: #444;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .faculty-card:hover {
+            transform: translateY(-5px);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Faculty Members</h1>
+
+    <div class="faculty-container">
+
+        <!-- Faculty 1 -->
+        <div class="faculty-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg"
+            alt="Faculty 1">
+
+            <h2>Dr. Rahul Sharma</h2>
+            <p><b>Designation:</b> Professor</p>
+            <p><b>Department:</b> Computer Science</p>
+            <p><b>Qualification:</b> Ph.D.</p>
+            <p><b>Email:</b> rahul@gmail.com</p>
+        </div>
+
+        <!-- Faculty 2 -->
+        <div class="faculty-card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg"
+            alt="Faculty 2">
+
+            <h2>Dr. Priya Singh</h2>
+            <p><b>Designation:</b> Associate Professor</p>
+            <p><b>Department:</b> AIML</p>
+            <p><b>Qualification:</b> Ph.D.</p>
+            <p><b>Email:</b> priya@gmail.com</p>
+        </div>
+
+        <!-- Faculty 3 -->
+        <div class="faculty-card">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg"
+            alt="Faculty 3">
+
+            <h2>Mr. Amit Verma</h2>
+            <p><b>Designation:</b> Assistant Professor</p>
+            <p><b>Department:</b> Information Technology</p>
+            <p><b>Qualification:</b> M.Tech</p>
+            <p><b>Email:</b> amit@gmail.com</p>
+        </div>
+
+        <!-- Faculty 4 -->
+        <div class="faculty-card">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg"
+            alt="Faculty 4">
+
+            <h2>Ms. Neha Gupta</h2>
+            <p><b>Designation:</b> Assistant Professor</p>
+            <p><b>Department:</b> Mathematics</p>
+            <p><b>Qualification:</b> M.Sc.</p>
+            <p><b>Email:</b> neha@gmail.com</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Faculty Information System | 2026</p>
+    </footer>
+
+</body>
+</html>
